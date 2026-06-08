@@ -1,4 +1,4 @@
-const CACHE = 'leave-tracker-v2';
+const CACHE = 'leave-tracker-v3';
 const ASSETS = ['./index.html', './manifest.json'];
 
 self.addEventListener('install', e => {
